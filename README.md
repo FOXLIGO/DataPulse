@@ -19,7 +19,7 @@ A lightweight, 100% offline Android app built with Kotlin and Material 3 to moni
 
 ## Download & Install (APK)
 
-1. Go to the [**Releases**](https://github.com/slayergaming47786-cyber/DataPulse/releases/latest) page.
+1. Go to the [**Releases**](https://github.com/FOXLIGO/DataPulse/releases/latest) page.
 2. Download **`app-debug.apk`** from the latest release assets.
 3. Open the downloaded APK on your Android phone and allow installation from unknown sources if prompted.
 
